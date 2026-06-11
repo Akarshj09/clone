@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify - Web Player: Music for everyone</title>
+  <link rel="stylesheet" href="spotify-style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== MAIN LAYOUT WRAPPER ===== -->
+  <div class="app-container">
+
+    <!-- ===== LEFT SIDEBAR ===== -->
+    <aside class="sidebar">
+
+      <!-- Logo -->
+      <div class="sidebar-logo">
+        <img
+          src="https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_Green.png"
+          alt="Spotify"
+          class="spotify-logo-svg"
+        />
+      </div>
+
+      <!-- Nav Menu -->
+      <nav class="sidebar-nav">
+        <ul>
+          <li class="nav-item active">
+            <a href="#">
+              <i class="fas fa-home"></i>
+              <span>Home</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#">
+              <i class="fas fa-search"></i>
+              <span>Search</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Your Library -->
+      <div class="library-section">
+        <div class="library-header">
+          <button class="library-btn">
+            <i class="fas fa-book-open"></i>
+            <span>Your Library</span>
+          </button>
+          <div class="library-actions">
+            <button class="icon-btn" title="Create playlist or folder">
+              <i class="fas fa-plus"></i>
+            </button>
+            <button class="icon-btn" title="Show more">
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Promo Cards -->
+        <div class="library-promo">
+          <div class="promo-card">
+            <p class="promo-title">Create your first playlist</p>
+            <p class="promo-desc">It's easy, we'll help you</p>
+            <button class="promo-btn">Create playlist</button>
+          </div>
+          <div class="promo-card">
+            <p class="promo-title">Let's find some podcasts to follow</p>
+            <p class="promo-desc">We'll keep you updated on new episodes</p>
+            <button class="promo-btn">Browse podcasts</button>
+          </div>
+        </div>
+
+        <!-- Legal links -->
+        <div class="sidebar-legal">
+          <a href="#">Legal</a>
+          <a href="#">Safety &amp; Privacy Center</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookies</a>
+          <a href="#">About Ads</a>
+          <a href="#">Accessibility</a>
+          <p class="copyright">&copy; 2024 Spotify AB</p>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-content">
+
+      <!-- Top Navigation Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="nav-arrow" id="btn-back"><i class="fas fa-chevron-left"></i></button>
+          <button class="nav-arrow" id="btn-forward"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="topbar-right">
+          <a href="#" class="topbar-link">Explore Premium</a>
+          <a href="#" class="topbar-link">
+            <i class="fas fa-download"></i> Install App
+          </a>
+          <button class="topbar-btn outline">Log in</button>
+          <button class="topbar-btn filled">Sign up</button>
+        </div>
+      </header>
+
+      <!-- Scrollable Feed -->
+      <div class="feed">
+
+        <!-- Greeting Section -->
+        <section class="greeting-section">
+          <h2 class="greeting-title">Good afternoon</h2>
+          <div class="greeting-grid">
+            <div class="greeting-card">
+              <img src="https://i.scdn.co/image/ab67706f00000003e8e28219724c2423afa4d320" alt="Liked Songs"/>
+              <span>Liked Songs</span>
+            </div>
+            <div class="greeting-card">
+              <img src="https://charts-images.scdn.co/assets/locale_en/regional/daily/region_us_default.jpg" alt="Top 50 USA"/>
+              <span>Top 50 - USA</span>
+            </div>
+            <div class="greeting-card">
+              <img src="https://charts-images.scdn.co/assets/locale_en/regional/daily/region_global_default.jpg" alt="Top 50 Global"/>
+              <span>Top 50 - Global</span>
+            </div>
+            <div class="greeting-card">
+              <img src="https://i.scdn.co/image/ab67706f000000034b23c6b28a7b47b2970d2e77" alt="Viral Hits"/>
+              <span>Viral Hits</span>
+            </div>
+            <div class="greeting-card">
+              <img src="https://i.scdn.co/image/ab67706f00000003b0fe40a6e1692822353c1513" alt="Hot Hits USA"/>
+              <span>Hot Hits USA</span>
+            </div>
+            <div class="greeting-card">
+              <img src="https://i.scdn.co/image/ab67706f000000034b23c6b28a7b47b2970d2e77" alt="Chill Hits"/>
+              <span>Chill Hits</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Featured Charts -->
+        <section class="feed-section">
+          <div class="section-header">
+            <h2 class="section-title">Featured Charts</h2>
+            <a href="#" class="show-all">Show all</a>
+          </div>
+          <div class="cards-row">
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://charts-images.scdn.co/assets/locale_en/regional/daily/region_global_default.jpg" alt="Top 50 Global"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-sub">Your daily update of the most played tracks right now.</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://charts-images.scdn.co/assets/locale_en/regional/daily/region_us_default.jpg" alt="Top 50 USA"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - USA</p>
+              <p class="card-sub">Your daily update of the most played tracks right now.</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://charts-images.scdn.co/assets/locale_en/regional/weekly/region_global_default.jpg" alt="Weekly Global"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Weekly Top Songs - Global</p>
+              <p class="card-sub">Your weekly update of the most played tracks globally.</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://charts-images.scdn.co/assets/locale_en/viral/daily/region_global_default.jpg" alt="Viral 50 Global"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Viral 50 - Global</p>
+              <p class="card-sub">Your daily update of the most viral tracks right now.</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://charts-images.scdn.co/assets/locale_en/viral/daily/region_us_default.jpg" alt="Viral 50 USA"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Viral 50 - USA</p>
+              <p class="card-sub">Your daily update of the most viral tracks right now.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Recently Played -->
+        <section class="feed-section">
+          <div class="section-header">
+            <h2 class="section-title">Recently played</h2>
+            <a href="#" class="show-all">Show all</a>
+          </div>
+          <div class="cards-row">
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67706f00000003b0fe40a6e1692822353c1513" alt="Hot Hits USA"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Hot Hits USA</p>
+              <p class="card-sub">Playlist</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67706f000000034b23c6b28a7b47b2970d2e77" alt="Mood Booster"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Mood Booster</p>
+              <p class="card-sub">Playlist</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67706f00000003e8e28219724c2423afa4d320" alt="Liked Songs"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Liked Songs</p>
+              <p class="card-sub">Playlist</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67706f000000034b23c6b28a7b47b2970d2e77" alt="Chill Hits"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Chill Hits</p>
+              <p class="card-sub">Playlist</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://charts-images.scdn.co/assets/locale_en/regional/daily/region_us_default.jpg" alt="Top 50"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - USA</p>
+              <p class="card-sub">Playlist</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Popular Artists -->
+        <section class="feed-section">
+          <div class="section-header">
+            <h2 class="section-title">Popular artists</h2>
+            <a href="#" class="show-all">Show all</a>
+          </div>
+          <div class="cards-row">
+            <div class="music-card artist-card">
+              <div class="card-img-wrap circle-img">
+                <img src="https://i.scdn.co/image/ab6761610000e5ebe672b5f553298dcdccb0e676" alt="Artist 1"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Taylor Swift</p>
+              <p class="card-sub">Artist</p>
+            </div>
+            <div class="music-card artist-card">
+              <div class="card-img-wrap circle-img">
+                <img src="https://i.scdn.co/image/ab6761610000e5eb55d39ab9c21d506aa52f7021" alt="Artist 2"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Drake</p>
+              <p class="card-sub">Artist</p>
+            </div>
+            <div class="music-card artist-card">
+              <div class="card-img-wrap circle-img">
+                <img src="https://i.scdn.co/image/ab6761610000e5eb8ae7f2aaa9817a704a87ea36" alt="Artist 3"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">The Weeknd</p>
+              <p class="card-sub">Artist</p>
+            </div>
+            <div class="music-card artist-card">
+              <div class="card-img-wrap circle-img">
+                <img src="https://i.scdn.co/image/ab6761610000e5eb006ff3c0136a71bfb9928032" alt="Artist 4"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Billie Eilish</p>
+              <p class="card-sub">Artist</p>
+            </div>
+            <div class="music-card artist-card">
+              <div class="card-img-wrap circle-img">
+                <img src="https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9" alt="Artist 5"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Bad Bunny</p>
+              <p class="card-sub">Artist</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Popular Albums -->
+        <section class="feed-section">
+          <div class="section-header">
+            <h2 class="section-title">Popular albums and singles</h2>
+            <a href="#" class="show-all">Show all</a>
+          </div>
+          <div class="cards-row">
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67616d00001e0212a2b8ed71798d12b54a19f4" alt="Album 1"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Midnights</p>
+              <p class="card-sub">2022 · Album</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67616d00001e028dc0d8019c3c41f3b9a6a3e7" alt="Album 2"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Starboy</p>
+              <p class="card-sub">2016 · Album</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452" alt="Album 3"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Certified Lover Boy</p>
+              <p class="card-sub">2021 · Album</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67616d00001e024b30e840f5cd97f0c7e70ae1" alt="Album 4"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Happier Than Ever</p>
+              <p class="card-sub">2021 · Album</p>
+            </div>
+            <div class="music-card">
+              <div class="card-img-wrap">
+                <img src="https://i.scdn.co/image/ab67616d00001e028b60fce84a15f9012d3d6562" alt="Album 5"/>
+                <button class="card-play-btn"><i class="fas fa-play"></i></button>
+              </div>
+              <p class="card-title">Un Verano Sin Ti</p>
+              <p class="card-sub">2022 · Album</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+      <!-- /feed -->
+
+    </main>
+
+  </div>
+  <!-- /app-container -->
+
+
+  <!-- ===== BOTTOM PLAYER BAR ===== -->
+  <footer class="player-bar">
+
+    <!-- Currently Playing -->
+    <div class="player-left">
+      <div class="now-playing-thumb">
+        <img src="https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452" alt="Now Playing"/>
+      </div>
+      <div class="now-playing-info">
+        <p class="track-name">One Dance</p>
+        <p class="track-artist">Drake, WizKid, Kyla</p>
+      </div>
+      <div class="now-playing-actions">
+        <button class="player-icon-btn" title="Save to Your Library">
+          <i class="far fa-heart"></i>
+        </button>
+        <button class="player-icon-btn" title="Picture-in-picture">
+          <i class="fas fa-up-right-from-square"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Controls -->
+    <div class="player-center">
+      <div class="player-controls">
+        <button class="ctrl-btn" title="Enable shuffle"><i class="fas fa-shuffle"></i></button>
+        <button class="ctrl-btn" title="Previous"><i class="fas fa-backward-step"></i></button>
+        <button class="ctrl-btn play-pause-btn" title="Play"><i class="fas fa-play"></i></button>
+        <button class="ctrl-btn" title="Next"><i class="fas fa-forward-step"></i></button>
+        <button class="ctrl-btn" title="Enable repeat"><i class="fas fa-repeat"></i></button>
+      </div>
+      <div class="player-progress">
+        <span class="time-elapsed">1:24</span>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar">
+            <div class="progress-filled" style="width: 55%;"></div>
+            <div class="progress-thumb"></div>
+          </div>
+        </div>
+        <span class="time-total">3:54</span>
+      </div>
+    </div>
+
+    <!-- Volume & Extra Controls -->
+    <div class="player-right">
+      <button class="player-icon-btn" title="Now Playing view"><i class="fas fa-microphone-lines"></i></button>
+      <button class="player-icon-btn" title="Queue"><i class="fas fa-list"></i></button>
+      <button class="player-icon-btn" title="Connect to a device"><i class="fas fa-computer"></i></button>
+      <div class="volume-control">
+        <button class="player-icon-btn" title="Mute"><i class="fas fa-volume-high"></i></button>
+        <div class="progress-bar-wrap volume-bar-wrap">
+          <div class="progress-bar">
+            <div class="progress-filled" style="width: 85%;"></div>
+            <div class="progress-thumb"></div>
+          </div>
+        </div>
+      </div>
+      <button class="player-icon-btn" title="Full screen"><i class="fas fa-up-right-and-down-left-from-center"></i></button>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
